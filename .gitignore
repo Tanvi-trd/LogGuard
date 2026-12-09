@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+reports/*
+logs/uploaded.log
+logs/large_test.log
+logs/invalid.log
+logs/mixed_test.log

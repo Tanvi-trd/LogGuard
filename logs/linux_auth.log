@@ -1,0 +1,10 @@
+Dec  9 09:00:01 ubuntu sshd[1001]: Accepted password for employee from 192.168.1.10 port 50120 ssh2
+Dec  9 09:05:10 ubuntu sshd[1002]: Failed password for root from 192.168.1.80 port 50121 ssh2
+Dec  9 09:05:20 ubuntu sshd[1003]: Failed password for root from 192.168.1.80 port 50122 ssh2
+Dec  9 09:05:30 ubuntu sshd[1004]: Failed password for root from 192.168.1.80 port 50123 ssh2
+Dec  9 09:05:40 ubuntu sshd[1005]: Failed password for root from 192.168.1.80 port 50124 ssh2
+Dec  9 09:05:50 ubuntu sshd[1006]: Failed password for root from 192.168.1.80 port 50125 ssh2
+Dec  9 09:06:00 ubuntu sshd[1007]: Accepted password for root from 192.168.1.80 port 50126 ssh2
+Dec  9 11:30:00 ubuntu sshd[1008]: Accepted publickey for employee from 192.168.1.10 port 50127 ssh2
+Dec  9 23:45:00 ubuntu sshd[1009]: Accepted password for admin from 192.168.1.90 port 50128 ssh2
+Dec 10 02:15:00 ubuntu sshd[1010]: Accepted password for guest from 192.168.1.95 port 50129 ssh2
